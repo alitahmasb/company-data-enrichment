@@ -36,3 +36,18 @@ Data Enrichment
 Quality Review
    ↓
 Final Dataset
+
+## Expected Output
+
+The final dataset will include structured fields such as:
+
+- Company Name
+- Website
+- Country
+- Industry
+- Company Description
+- Data Quality Status
+
+## Project Status
+
+Work in progress.
